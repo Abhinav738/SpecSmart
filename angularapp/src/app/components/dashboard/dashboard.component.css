@@ -1,0 +1,22 @@
+.container{
+    display:flex;
+    justify-content: space-between;
+    background-color: white;
+    color:black;
+    padding:10px;
+}
+li{
+
+    display: inline-block;
+    margin-left: 2rem;
+    color:black;
+    font-weight:bolder;
+    padding :10px;
+    padding-right: 5px;
+    cursor: pointer;
+    
+}
+app-navbar{
+    position: sticky;
+    top: 0;
+}

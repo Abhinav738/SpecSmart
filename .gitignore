@@ -1,0 +1,11 @@
+# Ignore Node Modules
+angularapp/node_modules
+springapp/target
+angularapp/package-lock.json
+
+
+
+
+#Ignore Target Files
+springapp/target
+springapp/target/*.class

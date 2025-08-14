@@ -1,0 +1,12 @@
+app-navbar{
+    position: sticky;
+    top: 0;
+
+
+}
+
+body{
+    overflow: hidden;
+    overflow-y: scroll;
+
+}

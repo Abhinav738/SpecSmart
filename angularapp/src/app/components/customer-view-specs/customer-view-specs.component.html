@@ -1,0 +1,43 @@
+<app-navbar></app-navbar>
+
+<div class="search-sort row bg-light">
+  <div class="col" style="display: flex; flex-direction: row; justify-content: end; align-items: center;" >
+  <b>Sort By Price : </b> &nbsp; <select name="sorting"  class="form-select form-select-sm input-lg " #sortBy (change)="sortByPrice(sortBy.value)"  aria-label=".form-select-sm example">
+  <option value="0" selected >Trending</option>
+  <option value="1">Low to high</option>
+  <option value="2">high to low</option>
+</select>
+  </div>
+  <div class="col  " style="font-size: larger;">
+  </div>
+  <div class="col " style="display: flex; flex-direction: row; justify-content: start; align-items: center;">
+    <P style="margin-top: 10px;" >Search : </P> &nbsp;
+    <input type="text" name="search" id="search" [(ngModel)]="searchData" (input)="search()"  placeholder="Search By Category">
+  </div>
+</div>
+<div class="container"> 
+  <br><br><br><br><br><br><br><br>
+    <div class="card">
+        <ul *ngFor="let item of specs">            
+            <div class="card-body text-center" style="cursor: pointer;" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+                <img src="../../../assets/images/{{item.imageUrl}}" width="200px" alt="img"><br><br>
+                <p>{{item.name}}</p><br>
+                <b>Category: </b><span>{{item.category}}</span> <br>
+                <b>Description: </b> <span>{{item.description}}</span> <br>
+                <b>Price: </b><span>{{item.price}}</span> <br>
+                <b>quantity:</b><span>{{item.quantity}}</span> <br>
+                <button type="button" class="add-to-cart" data-bs-toggle="modal" data-bs-target="#exampleModal1" (click)="addSpecsToCart(item)">Add to Cart</button>
+                
+             </div>
+          </ul>
+        </div>
+
+
+
+
+        <div>
+
+        </div>
+  
+
+<div>  

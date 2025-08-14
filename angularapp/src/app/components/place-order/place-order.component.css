@@ -1,0 +1,14 @@
+app-navbar{
+    position: sticky;
+    top: 0;
+}
+
+
+
+
+.placeOrder{
+    position: fixed;
+    top: 150px;
+    left: 400px;
+}
+
